@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 const navItems = [
-  { number: '01', text: 'Dashboard', href: '/' },
+  { number: '01', text: 'Dashboard', href: '/dashboard' },
   { number: '02', text: 'Projects', href: '/projects' },
   { number: '03', text: 'Tailor Resume', href: '/tailor' },
   { number: '04', text: 'History', href: '/history' },
@@ -29,7 +29,7 @@ export default function OverlayMenu({ isOpen, onClose, onLogout }) {
 
       <nav className="flex flex-col gap-6 md:gap-10">
         {navItems.map((item) => {
-          const isActive = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href);
+          const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`);
 
           return (
             <Link

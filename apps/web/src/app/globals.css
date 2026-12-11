@@ -33,6 +33,17 @@
   --font-mono: "Geist Mono", ui-monospace, monospace;
 }
 
+/* Smooth anchor scrolling (e.g. "See how it works" -> #how) */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* Selection */
 ::selection {
   background: var(--color-rose);

@@ -44,7 +44,7 @@ export const useRequireAuth = () => {
 
   const logout = () => {
     clearToken();
-    router.replace('/login');
+    router.replace('/');
   };
 
   return { user, loading, logout };

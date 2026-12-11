@@ -23,7 +23,7 @@ export default function RegisterPage() {
     try {
       const data = await api.post('/api/auth/register', { name, email, password });
       setToken(data.token);
-      router.push('/');
+      router.push('/dashboard');
     } catch (err) {
       setError(err.message || 'Registration failed');
     } finally {

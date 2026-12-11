@@ -22,7 +22,7 @@ export default function LoginPage() {
     try {
       const data = await api.post('/api/auth/login', { email, password });
       setToken(data.token);
-      router.push('/');
+      router.push('/dashboard');
     } catch (err) {
       setError(err.message || 'Login failed');
     } finally {
